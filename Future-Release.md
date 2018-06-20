@@ -5,5 +5,6 @@
 * Multiplayer functionality; where multiple people playing on different computers can play Angry-Beaver and cooperate in the game.
 
 ### Future Updates:
+* Music and sound
 * More cohesive in the graphics and UI.
 * Further code testing and player feedback.
